@@ -12,8 +12,32 @@
     <generator>Hugo -- 0.152.2</generator>
     <language>en</language>
     <copyright>©nhienit</copyright>
-    <lastBuildDate>Fri, 20 Nov 2026 10:33:38 +0700</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://nhienit2010.github.io/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>About</title>
+      <link>https://nhienit2010.github.io/about/</link>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://nhienit2010.github.io/about/</guid>
+      <description>&lt;p&gt;Hi everyone, I am nhienit! On this blog, I share technical notes, write-ups, and insights gained throughout my research.&lt;/p&gt;
+&lt;h3 id=&#34;certifications&#34;&gt;#Certifications&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://www.credential.net/77c9daea-cb6a-4ba7-8552-015d98ae96f0#acc.NaPCUl5n&#34;&gt;OffSec Web Expert (OSWE)&lt;/a&gt; — OffSec&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://portswigger.net/web-security/e/c/821f94f27332d69f&#34;&gt;Burp Suite Certified Practitioner&lt;/a&gt; — PortSwigger Web Security Academy&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;hall-of-fame&#34;&gt;#Hall of Fame&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;2026&lt;/strong&gt; – MSRC Q2 Leaderboard&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;2026&lt;/strong&gt; – MSRC Q1 Leaderboard&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;2025&lt;/strong&gt; – Adobe Researcher Hall of Fame&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;2024&lt;/strong&gt; – Informatica Security Researcher Hall of Fame&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;2024&lt;/strong&gt; – LG Electronics Vulnerability Report &amp;amp; Reward&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;2023&lt;/strong&gt; – ZohoCorp Hacker Board Hall of Fame&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;2023&lt;/strong&gt; – Huntr Q2 Top 1 Leaderboard Monthly&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;vulnerability-disclosure&#34;&gt;#Vulnerability Disclosure&lt;/h3&gt;
+&lt;p&gt;&lt;u&gt;&lt;strong&gt;2026&lt;/strong&gt;&lt;/u&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>CVE-2025-49538 – Adobe ColdFusion Auth Bypass XXE</title>
       <link>https://nhienit2010.github.io/posts/adobe-coldfusion-auth-bypass-xxe/</link>
